@@ -1,0 +1,10 @@
+langchain
+langchain-community
+chromadb
+sentence-transformers
+PyMuPDF
+openai
+groq
+huggingface-hub
+python-dotenv
+rapidfuzz
